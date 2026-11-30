@@ -1,8 +1,8 @@
-import cfg from '../config/puzzles.json?v=z2-1' with {type:'json'};
-import combat from '../config/combat.json?v=z2-1' with {type:'json'};
-import {CipherModel} from './Models.js?v=z2-1';
-import {el,button} from '../ui/dom.js?v=z2-1';
-import {palette as p,color} from '../theme/palette.js?v=z2-1';
+import cfg from '../config/puzzles.json?v=z2-2' with {type:'json'};
+import combat from '../config/combat.json?v=z2-2' with {type:'json'};
+import {CipherModel} from './Models.js?v=z2-2';
+import {el,button} from '../ui/dom.js?v=z2-2';
+import {palette as p,color} from '../theme/palette.js?v=z2-2';
 export class Cryptogram{
  constructor(host,entry,options){this.host=host;this.scene=host.scene;this.entry=entry;this.options=options;this.model=new CipherModel(entry,options);this.objects=[];this.originalRows=[...this.scene.room.rows]}
  begin(){if(!this.options.short)this.resetWorld()}

@@ -1,8 +1,8 @@
-import cfg from '../config/puzzles.json?v=z2-1' with {type:'json'};
-import combat from '../config/combat.json?v=z2-1' with {type:'json'};
-import sayings from '../../content/boss_peribahasa.json?v=z2-1' with {type:'json'};
-import {palette as p,color} from '../theme/palette.js?v=z2-1';
-import {recordBoss} from '../systems/CompanionState.js?v=z2-1';
+import cfg from '../config/puzzles.json?v=z2-2' with {type:'json'};
+import combat from '../config/combat.json?v=z2-2' with {type:'json'};
+import sayings from '../../content/boss_peribahasa.json?v=z2-2' with {type:'json'};
+import {palette as p,color} from '../theme/palette.js?v=z2-2';
+import {recordBoss} from '../systems/CompanionState.js?v=z2-2';
 export class Boss{
  constructor(scene,data){this.scene=scene;this.data=data;[this.x,this.y]=scene.tilePos(data.tile);this.round=scene.state.bossRound||1;this.hp=cfg.boss.healthPerRound;this.node=scene.renderer.draw(data.key,this.x,this.y).setScale(2);this.label=scene.renderer.label(this.node,scene.t[data.nameKey],true);this.phase='intro';this.timer=cfg.boss.introMs;this.marks=[];this.waiting=false;this.buff=1;this.stunned=0;scene.soundFx.stop();scene.hud.message(scene.t[data.nameKey])}
  update(delta){if(this.hp<=0||this.waiting)return;this.timer-=delta;this.stunned=Math.max(0,this.stunned-delta);if(this.stunned>0)return;if(this.phase==='intro'){if(this.timer<=0){this.phase='rest';this.timer=cfg.boss.cooldownMs}return}if(this.phase==='rest'&&this.timer<=0){this.tell();return}if(this.phase==='white'&&this.timer<=0){this.phase='ember';this.timer=cfg.boss.tellEmberMs;this.node.setTint(color(p.ember));for(const mark of this.marks)mark.node.setStrokeStyle(3,color(p.ember));return}if(this.phase==='ember'&&this.timer<=0){this.strike();this.phase='rest';this.timer=cfg.boss.cooldownMs/this.buff;this.node.clearTint()}}

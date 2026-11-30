@@ -182,5 +182,8 @@
   "kind_class-shift": "Match roots with their affixed forms",
   "kind_idiom": "Match idioms with their meanings",
   "bossStun": "The words are understood. Beringin Sunyi is stunned.",
-  "bossBuff": "The phrase falters. Beringin Sunyi grows stronger."
+  "bossBuff": "The phrase falters. Beringin Sunyi grows stronger.",
+  "enterFullscreen": "Enter fullscreen",
+  "exitFullscreen": "Exit fullscreen",
+  "fullscreenUnavailable": "This browser could not open fullscreen. Try Chrome or add the game to your home screen."
 }

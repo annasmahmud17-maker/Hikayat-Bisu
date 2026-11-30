@@ -182,5 +182,8 @@
   "kind_class-shift": "Padankan kata dasar dengan bentuk berimbuhan",
   "kind_idiom": "Padankan simpulan bahasa dengan maknanya",
   "bossStun": "Kata difahami. Beringin Sunyi terpegun.",
-  "bossBuff": "Kata tersasar. Beringin Sunyi menjadi lebih kuat."
+  "bossBuff": "Kata tersasar. Beringin Sunyi menjadi lebih kuat.",
+  "enterFullscreen": "Buka skrin penuh",
+  "exitFullscreen": "Keluar skrin penuh",
+  "fullscreenUnavailable": "Pelayar ini tidak membenarkan skrin penuh. Cuba buka dalam Chrome atau tambah permainan ke skrin utama."
 }

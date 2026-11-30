@@ -1,4 +1,4 @@
-import {loadContent} from '../systems/Content.js?v=z2-1';
+import {loadContent} from '../systems/Content.js?v=z2-2';
 const files={CR:'cryptograms',RV:'crossings',CM:'cardsets',TD:'defence_waves'};
 export class PuzzleContent{
  static async load(){const entries=await Promise.all(Object.entries(files).map(async([style,file])=>[style,await loadContent(file+'.json')]));return new PuzzleContent(Object.fromEntries(entries))}

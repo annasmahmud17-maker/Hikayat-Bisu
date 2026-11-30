@@ -1,13 +1,13 @@
-import cfg from '../config/puzzles.json?v=z2-1' with {type:'json'};
-import combat from '../config/combat.json?v=z2-1' with {type:'json'};
-import {solveSeal} from '../systems/WorldState.js?v=z2-1';
-import {Save} from '../systems/Save.js?v=z2-1';
-import {HintLedger} from './Models.js?v=z2-1';
-import {Cryptogram} from './Cryptogram.js?v=z2-1';
-import {Crossing} from './Crossing.js?v=z2-1';
-import {Matching} from './Matching.js?v=z2-1';
-import {Defence} from './Defence.js?v=z2-1';
-import {el,button,theme} from '../ui/dom.js?v=z2-1';
+import cfg from '../config/puzzles.json?v=z2-2' with {type:'json'};
+import combat from '../config/combat.json?v=z2-2' with {type:'json'};
+import {solveSeal} from '../systems/WorldState.js?v=z2-2';
+import {Save} from '../systems/Save.js?v=z2-2';
+import {HintLedger} from './Models.js?v=z2-2';
+import {Cryptogram} from './Cryptogram.js?v=z2-2';
+import {Crossing} from './Crossing.js?v=z2-2';
+import {Matching} from './Matching.js?v=z2-2';
+import {Defence} from './Defence.js?v=z2-2';
+import {el,button,theme} from '../ui/dom.js?v=z2-2';
 const engines={CR:Cryptogram,RV:Crossing,CM:Matching,TD:Defence};
 export class PuzzleHost{
  constructor(scene){this.scene=scene;this.active=null;this.worldActive=false;this.guardian=null}

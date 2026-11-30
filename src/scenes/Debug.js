@@ -1,10 +1,10 @@
 import * as Phaser from 'https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.esm.js';
-import {stringsFor} from '../systems/Strings.js?v=z2-1';
-import {findCompanion,recordBoss,companionIds} from '../systems/CompanionState.js?v=z2-1';
-import {Save} from '../systems/Save.js?v=z2-1';
-import {el,button,theme} from '../ui/dom.js?v=z2-1';
-import cfg from '../config/combat.json?v=z2-1' with {type:'json'};
-import sayings from '../../content/boss_peribahasa.json?v=z2-1' with {type:'json'};
+import {stringsFor} from '../systems/Strings.js?v=z2-2';
+import {findCompanion,recordBoss,companionIds} from '../systems/CompanionState.js?v=z2-2';
+import {Save} from '../systems/Save.js?v=z2-2';
+import {el,button,theme} from '../ui/dom.js?v=z2-2';
+import cfg from '../config/combat.json?v=z2-2' with {type:'json'};
+import sayings from '../../content/boss_peribahasa.json?v=z2-2' with {type:'json'};
 export class Debug extends Phaser.Scene{
  constructor(){super('debug')}
  create(){

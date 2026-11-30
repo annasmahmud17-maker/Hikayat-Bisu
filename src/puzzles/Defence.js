@@ -1,7 +1,7 @@
-import cfg from '../config/puzzles.json?v=z2-1' with {type:'json'};
-import {DefenceModel} from './Models.js?v=z2-1';
-import {el,button} from '../ui/dom.js?v=z2-1';
-import {palette as p} from '../theme/palette.js?v=z2-1';
+import cfg from '../config/puzzles.json?v=z2-2' with {type:'json'};
+import {DefenceModel} from './Models.js?v=z2-2';
+import {el,button} from '../ui/dom.js?v=z2-2';
+import {palette as p} from '../theme/palette.js?v=z2-2';
 export class Defence{
  constructor(host,entry,options){this.host=host;this.scene=host.scene;this.model=new DefenceModel(entry,options);this.selected='nama';this.blocked=null}
  begin(){this.last=performance.now();this.timer=this.scene.time.addEvent({delay:cfg.TD.tickMs,loop:true,callback:()=>{const now=performance.now(),delta=Math.min(now-this.last,cfg.TD.tickMs*3);this.last=now;if(document.hidden)return;this.model.tick(delta);this.draw();if(this.model.finished&&!this.reported){this.reported=true;if(this.model.failed){if(this.host.wrong())return;this.host.message(this.scene.t.defenceRetry);this.host.render()}else this.host.succeed()}}})}
