@@ -1,6 +1,6 @@
-import cfg from '../config/combat.json?v=z2-1' with {type:'json'};
-import {canOccupy,dominantAxis} from '../systems/WorldState.js?v=z2-1';
-import {palette as p,color} from '../theme/palette.js?v=z2-1';
+import cfg from '../config/combat.json?v=z2-2' with {type:'json'};
+import {canOccupy,dominantAxis} from '../systems/WorldState.js?v=z2-2';
+import {palette as p,color} from '../theme/palette.js?v=z2-2';
 const vector={north:{x:0,y:-1},south:{x:0,y:1},east:{x:1,y:0},west:{x:-1,y:0}};
 export class Hero{
  constructor(scene,x,y){this.scene=scene;this.x=x;this.y=y;this.facing='south';this.invincibleUntil=0;this.slashAt=-Infinity;this.dead=false;this.node=scene.renderer.draw(scene.s.look,x,y,this.facing)}

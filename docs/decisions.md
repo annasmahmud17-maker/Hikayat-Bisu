@@ -96,3 +96,11 @@
 - Beringin uses root slams, falling leaves and a room-dimming silence pulse, with white/ember tells and two between-round Kata Kunci puzzles. Correct answers stun, wrong answers buff. Exactly-once rewards add one heart container and the draft proverb. A Pondok sits immediately before the arena, and the exit requires both five seals and boss defeat.
 - Keep the addendum's Pondok respawn and Bayang rules. Closing, defeating a guardian, leaving a room or being defeated must clear temporary engine state and timers safely. Reset the retired TEMP seals once using puzzleRevision 2, preserving identity, currency, settings, repository and compatible save data.
 - Release token z2-1 covers every static module/JSON import and offline cache entry, preventing old cached Phase 1 modules from mixing with the engines. No build dependencies or external art/audio assets are introduced. See zelda-phase-2-qa.md for observed browser checks and explicit physical-device gaps.
+
+## Fullscreen toggle (2026-11-30)
+
+- Add one global 56 CSS pixel fullscreen toggle at the safe-area top right across title, camp, play, menus and puzzles. Request fullscreen on the document root so canvas and HTML controls stay together. Native fullscreen changes, including Escape/back, update its accessible Malay/English label and pressed state. Browser denial or missing API shows a local message and leaves the game usable.
+- Keep the toggle inside an open native dialog's top layer, then restore it to the page when the dialog closes. Shift a play button left only while it overlaps the reserved corner; retain the player's saved layout. No gameplay, save schema or automatic fullscreen entry changes.
+- Bump the complete resource graph and service-worker cache to z2-2 so installed phones receive the button. Physical Android browser fullscreen behavior remains a device test.
+
+- QA: all 17 existing checks pass; preview confirms the top-right control across title, camp, play and the native Menu dialog. The remote browser declines fullscreen requests, so the caught rejection and localized fallback were observed; actual enter/exit needs a phone check. The fallback notice dismisses after the configured message duration and never blocks play controls.

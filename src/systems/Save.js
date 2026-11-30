@@ -1,5 +1,5 @@
-import defaults from '../config/settings.json?v=z2-1' with {type:'json'};
-import config from '../config/foundation.json?v=z2-1' with {type:'json'};
+import defaults from '../config/settings.json?v=z2-2' with {type:'json'};
+import config from '../config/foundation.json?v=z2-2' with {type:'json'};
 const clone=value=>structuredClone(value);
 export function migrate(record){
  const s=clone(defaults);

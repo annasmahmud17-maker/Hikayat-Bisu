@@ -1,6 +1,6 @@
-import cfg from '../config/puzzles.json?v=z2-1' with {type:'json'};
-import {CardModel} from './Models.js?v=z2-1';
-import {el,button} from '../ui/dom.js?v=z2-1';
+import cfg from '../config/puzzles.json?v=z2-2' with {type:'json'};
+import {CardModel} from './Models.js?v=z2-2';
+import {el,button} from '../ui/dom.js?v=z2-2';
 export class Matching{
  constructor(host,entry,options){this.host=host;this.scene=host.scene;this.entry=entry;this.model=new CardModel(entry,options)}
  get canHint(){return !this.model.busy&&!this.model.done}

@@ -1,9 +1,9 @@
 import * as Phaser from 'https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.esm.js';
-import catalog from '../../content/stage_catalog.json?v=z2-1' with {type:'json'};
-import {stringsFor} from '../systems/Strings.js?v=z2-1';
-import {palette as p} from '../theme/palette.js?v=z2-1';
-import {panel,el,button} from '../ui/dom.js?v=z2-1';
-import {Save} from '../systems/Save.js?v=z2-1';
+import catalog from '../../content/stage_catalog.json?v=z2-2' with {type:'json'};
+import {stringsFor} from '../systems/Strings.js?v=z2-2';
+import {palette as p} from '../theme/palette.js?v=z2-2';
+import {panel,el,button} from '../ui/dom.js?v=z2-2';
+import {Save} from '../systems/Save.js?v=z2-2';
 export class Map extends Phaser.Scene{
  constructor(){super('map')}
  init(data){this.returnTo=data.returnTo||'camp'}

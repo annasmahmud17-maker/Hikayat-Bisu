@@ -109,7 +109,8 @@
     "messageMs": 2500,
     "nameMax": 24,
     "debugKata": 200,
-    "volumeStep": 0.05
+    "volumeStep": 0.05,
+    "fullscreenInset": 8
   },
   "miniBoss": {
     "health": 6,

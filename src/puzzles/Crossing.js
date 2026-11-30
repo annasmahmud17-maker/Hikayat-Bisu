@@ -1,8 +1,8 @@
-import cfg from '../config/puzzles.json?v=z2-1' with {type:'json'};
-import combat from '../config/combat.json?v=z2-1' with {type:'json'};
-import {CrossingModel,shuffle} from './Models.js?v=z2-1';
-import {el,button} from '../ui/dom.js?v=z2-1';
-import {palette as p,color} from '../theme/palette.js?v=z2-1';
+import cfg from '../config/puzzles.json?v=z2-2' with {type:'json'};
+import combat from '../config/combat.json?v=z2-2' with {type:'json'};
+import {CrossingModel,shuffle} from './Models.js?v=z2-2';
+import {el,button} from '../ui/dom.js?v=z2-2';
+import {palette as p,color} from '../theme/palette.js?v=z2-2';
 export class Crossing{
  constructor(host,entry,options){this.host=host;this.scene=host.scene;this.entry=entry;this.options=options;this.model=new CrossingModel(entry,options);this.objects=[];this.timer=0;this.logs=[];this.row=0;this.riding=null;this.world=true}
  begin(){this.reset();this.tap=event=>{if(this.options.short||event.target.closest('button,.world-dock'))return;const rect=this.scene.game.canvas.getBoundingClientRect(),x=(event.clientX-rect.left)*combat.resolution.width/rect.width+this.scene.cameras.main.scrollX,y=(event.clientY-rect.top)*combat.resolution.height/rect.height+this.scene.cameras.main.scrollY,halfHeight=Math.max(cfg.RV.logHeight/2,combat.ui.minimumTarget*combat.resolution.height/rect.height/2);const log=this.logs[this.row]?.find(l=>Math.abs(l.x-x)<=cfg.RV.logWidth/2&&Math.abs(l.y-y)<=halfHeight);if(log){event.preventDefault();event.stopPropagation();this.walkTarget=log}};document.addEventListener('pointerdown',this.tap,{capture:true,passive:false});if(this.options.short)this.tick=this.scene.time.addEvent({delay:cfg.TD.tickMs,loop:true,callback:()=>this.update(cfg.TD.tickMs,{x:0,y:0})})}

@@ -1,5 +1,5 @@
-import cfg from '../config/puzzles.json?v=z2-1' with {type:'json'};
-import economy from '../config/economy.json?v=z2-1' with {type:'json'};
+import cfg from '../config/puzzles.json?v=z2-2' with {type:'json'};
+import economy from '../config/economy.json?v=z2-2' with {type:'json'};
 export const normalize=value=>String(value).normalize('NFC').trim().replace(/\s+/gu,' ').toLocaleLowerCase();
 export function shuffle(values,random=Math.random){const out=[...values];for(let i=out.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}return out}
 export class HintLedger{
